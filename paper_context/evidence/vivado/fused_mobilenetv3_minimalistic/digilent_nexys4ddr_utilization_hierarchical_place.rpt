@@ -1,0 +1,167 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
+| Date         : Thu Dec 10 18:58:43 2026
+| Host         : LAPTOP-CSM08B9Q running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -file digilent_nexys4ddr_utilization_hierarchical_place.rpt
+| Design       : digilent_nexys4ddr
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Fully Placed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------+-------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|          Instance          |             Module            | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------+-------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| digilent_nexys4ddr         |                         (top) |      25257 |      24469 |     684 |  104 | 13498 |     65 |     85 |        140 |
+|   (digilent_nexys4ddr)     |                         (top) |       1707 |       1561 |     144 |    2 |  1958 |     10 |     17 |          0 |
+|   Cfu                      |                           Cfu |      20961 |      20319 |     540 |  102 | 10075 |     54 |     60 |        136 |
+|     (Cfu)                  |                           Cfu |          2 |          2 |       0 |    0 |   882 |      0 |      0 |          0 |
+|     u_core                 |                      dsc_core |      20959 |      20317 |     540 |  102 |  9193 |     54 |     60 |        136 |
+|       (u_core)             |                      dsc_core |       7624 |       7560 |      12 |   52 |  6344 |      1 |      0 |         88 |
+|       ENG[0].u_rq          |                   dsc_requant |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       ENG[1].u_rq          |                 dsc_requant_0 |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       ENG[2].u_rq          |                 dsc_requant_1 |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       ENG[3].u_rq          |                 dsc_requant_2 |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       ENG[4].u_rq          |                 dsc_requant_3 |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       ENG[5].u_rq          |                 dsc_requant_4 |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       ENG[6].u_rq          |                 dsc_requant_5 |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       ENG[7].u_rq          |                 dsc_requant_6 |        437 |        433 |       0 |    4 |   278 |      0 |      0 |          4 |
+|       ENG[8].u_rq          |                 dsc_requant_7 |        431 |        427 |       0 |    4 |   214 |      0 |      0 |          4 |
+|       G_BANK[0].u_dw       |                     dsc_ram32 |        106 |        106 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[0].u_if       |                     dsc_ram64 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_118 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_119 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[1].u_dw       |                   dsc_ram32_8 |          9 |          9 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[1].u_if       |                   dsc_ram64_9 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_116 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_117 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[2].u_dw       |                  dsc_ram32_10 |         73 |         73 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[2].u_if       |                  dsc_ram64_11 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_114 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_115 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[3].u_dw       |                  dsc_ram32_12 |          9 |          9 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[3].u_if       |                  dsc_ram64_13 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_112 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_113 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[4].u_dw       |                  dsc_ram32_14 |         81 |         81 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[4].u_if       |                  dsc_ram64_15 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_110 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_111 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[5].u_dw       |                  dsc_ram32_16 |          9 |          9 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[5].u_if       |                  dsc_ram64_17 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_108 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_109 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[6].u_dw       |                  dsc_ram32_18 |         17 |         17 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[6].u_if       |                  dsc_ram64_19 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_106 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_107 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[7].u_dw       |                  dsc_ram32_20 |          9 |          9 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[7].u_if       |                  dsc_ram64_21 |          3 |          3 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_104 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_105 |          2 |          2 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[8].u_dw       |                  dsc_ram32_22 |        786 |        786 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_BANK[8].u_if       |                  dsc_ram64_23 |          2 |          2 |       0 |    0 |     0 |      2 |      0 |          0 |
+|         hi                 |                 dsc_ram32_102 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|         lo                 |                 dsc_ram32_103 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       G_PRW[0].u_pw        |     dsc_ram32__parameterized0 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[10].u_pw       |  dsc_ram32__parameterized0_24 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[11].u_pw       |  dsc_ram32__parameterized0_25 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[12].u_pw       |  dsc_ram32__parameterized0_26 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[13].u_pw       |  dsc_ram32__parameterized0_27 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[14].u_pw       |  dsc_ram32__parameterized0_28 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[15].u_pw       |  dsc_ram32__parameterized0_29 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[16].u_pw       |  dsc_ram32__parameterized0_30 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[17].u_pw       |  dsc_ram32__parameterized0_31 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[18].u_pw       |  dsc_ram32__parameterized0_32 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[19].u_pw       |  dsc_ram32__parameterized0_33 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[1].u_pw        |  dsc_ram32__parameterized0_34 |         84 |         84 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[20].u_pw       |  dsc_ram32__parameterized0_35 |         85 |         85 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[21].u_pw       |  dsc_ram32__parameterized0_36 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[22].u_pw       |  dsc_ram32__parameterized0_37 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[23].u_pw       |  dsc_ram32__parameterized0_38 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[24].u_pw       |  dsc_ram32__parameterized0_39 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[25].u_pw       |  dsc_ram32__parameterized0_40 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[26].u_pw       |  dsc_ram32__parameterized0_41 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[27].u_pw       |  dsc_ram32__parameterized0_42 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[28].u_pw       |  dsc_ram32__parameterized0_43 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[29].u_pw       |  dsc_ram32__parameterized0_44 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[2].u_pw        |  dsc_ram32__parameterized0_45 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[30].u_pw       |  dsc_ram32__parameterized0_46 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[31].u_pw       |  dsc_ram32__parameterized0_47 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[32].u_pw       |  dsc_ram32__parameterized0_48 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[33].u_pw       |  dsc_ram32__parameterized0_49 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[34].u_pw       |  dsc_ram32__parameterized0_50 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[35].u_pw       |  dsc_ram32__parameterized0_51 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[36].u_pw       |  dsc_ram32__parameterized0_52 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[37].u_pw       |  dsc_ram32__parameterized0_53 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[38].u_pw       |  dsc_ram32__parameterized0_54 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[39].u_pw       |  dsc_ram32__parameterized0_55 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[3].u_pw        |  dsc_ram32__parameterized0_56 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[40].u_pw       |  dsc_ram32__parameterized0_57 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[41].u_pw       |  dsc_ram32__parameterized0_58 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[42].u_pw       |  dsc_ram32__parameterized0_59 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[43].u_pw       |  dsc_ram32__parameterized0_60 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[44].u_pw       |  dsc_ram32__parameterized0_61 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[45].u_pw       |  dsc_ram32__parameterized0_62 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[46].u_pw       |  dsc_ram32__parameterized0_63 |        123 |        123 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[47].u_pw       |  dsc_ram32__parameterized0_64 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[48].u_pw       |  dsc_ram32__parameterized0_65 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[49].u_pw       |  dsc_ram32__parameterized0_66 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[4].u_pw        |  dsc_ram32__parameterized0_67 |         84 |         84 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[50].u_pw       |  dsc_ram32__parameterized0_68 |        123 |        123 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[51].u_pw       |  dsc_ram32__parameterized0_69 |        123 |        123 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[52].u_pw       |  dsc_ram32__parameterized0_70 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[53].u_pw       |  dsc_ram32__parameterized0_71 |        123 |        123 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[54].u_pw       |  dsc_ram32__parameterized0_72 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[55].u_pw       |  dsc_ram32__parameterized0_73 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[5].u_pw        |  dsc_ram32__parameterized0_74 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[6].u_pw        |  dsc_ram32__parameterized0_75 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[7].u_pw        |  dsc_ram32__parameterized0_76 |        122 |        122 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[8].u_pw        |  dsc_ram32__parameterized0_77 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       G_PRW[9].u_pw        |  dsc_ram32__parameterized0_78 |         83 |         83 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       L1[0].u_l            |                      dsc_lut8 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[1].u_l            |                   dsc_lut8_79 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[2].u_l            |                   dsc_lut8_80 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[3].u_l            |                   dsc_lut8_81 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[4].u_l            |                   dsc_lut8_82 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[5].u_l            |                   dsc_lut8_83 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[6].u_l            |                   dsc_lut8_84 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[7].u_l            |                   dsc_lut8_85 |         60 |         12 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       L1[8].u_l            |                   dsc_lut8_86 |         63 |         15 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       u_dwb                |                  dsc_ram32_87 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       u_dwm                |                  dsc_ram32_88 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       u_dws                |                  dsc_ram32_89 |         42 |         42 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       u_exb                |                  dsc_ram32_90 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       u_exm                |                  dsc_ram32_91 |          1 |          1 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       u_exs                |                  dsc_ram32_92 |        354 |        354 |       0 |    0 |     0 |      1 |      0 |          0 |
+|       u_exw                |     dsc_ram64__parameterized0 |          2 |          2 |       0 |    0 |     0 |     16 |      0 |          0 |
+|         hi                 |     dsc_ram32__parameterized1 |          2 |          2 |       0 |    0 |     0 |      8 |      0 |          0 |
+|         lo                 | dsc_ram32__parameterized1_101 |          1 |          1 |       0 |    0 |     0 |      8 |      0 |          0 |
+|       u_gate               |                  dsc_ram32_93 |         12 |         12 |       0 |    0 |     0 |      0 |      1 |          0 |
+|       u_l2                 |                   dsc_lut8_94 |         63 |         15 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       u_l3                 |                   dsc_lut8_95 |         63 |         15 |      48 |    0 |     0 |      0 |      0 |          0 |
+|       u_out                |     dsc_ram32__parameterized3 |         32 |         32 |       0 |    0 |     0 |      4 |      0 |          0 |
+|       u_prb                |     dsc_ram32__parameterized2 |          2 |          2 |       0 |    0 |     3 |      0 |      1 |          0 |
+|       u_prm                |  dsc_ram32__parameterized2_96 |          2 |          2 |       0 |    0 |     1 |      0 |      1 |          0 |
+|       u_prs                |  dsc_ram32__parameterized2_97 |         43 |         43 |       0 |    0 |     1 |      0 |      1 |          0 |
+|       u_rq_dw              |                dsc_requant_98 |        439 |        434 |       0 |    5 |   278 |      0 |      0 |          4 |
+|       u_rq_g               |                dsc_requant_99 |        458 |        454 |       0 |    4 |   298 |      0 |      0 |          4 |
+|       u_rq_pr              |               dsc_requant_100 |        442 |        437 |       0 |    5 |   278 |      0 |      0 |          4 |
+|   VexRiscv                 |                      VexRiscv |       2614 |       2614 |       0 |    0 |  1465 |      1 |      8 |          4 |
+|     (VexRiscv)             |                      VexRiscv |       1153 |       1153 |       0 |    0 |  1307 |      0 |      2 |          4 |
+|     IBusCachedPlugin_cache |              InstructionCache |        843 |        843 |       0 |    0 |    95 |      1 |      1 |          0 |
+|     dataCache_1            |                     DataCache |        625 |        625 |       0 |    0 |    63 |      0 |      5 |          0 |
++----------------------------+-------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
