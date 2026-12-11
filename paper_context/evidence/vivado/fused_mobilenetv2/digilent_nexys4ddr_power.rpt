@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date             : Wed Oct  7 12:26:00 2026
+| Date             : Fri Dec 11 13:31:45 2026
 | Host             : LAPTOP-CSM08B9Q running 64-bit Ubuntu 26.04 LTS
 | Command          : report_power -file digilent_nexys4ddr_power.rpt
 | Design           : digilent_nexys4ddr
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.224        |
+| Total On-Chip Power (W)  | 1.275        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.110        |
+| Dynamic (W)              | 1.161        |
 | Device Static (W)        | 0.114        |
 | Effective TJA (C/W)      | 4.6          |
-| Max Ambient (C)          | 79.4         |
-| Junction Temperature (C) | 30.6         |
+| Max Ambient (C)          | 79.2         |
+| Junction Temperature (C) | 30.8         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,22 +52,22 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.047 |        8 |       --- |             --- |
-| Slice Logic              |     0.139 |    45626 |       --- |             --- |
-|   LUT as Logic           |     0.120 |    23526 |     63400 |           37.11 |
-|   CARRY4                 |     0.015 |     3468 |     15850 |           21.88 |
-|   Register               |     0.004 |    12477 |    126800 |            9.84 |
+| Clocks                   |     0.049 |        8 |       --- |             --- |
+| Slice Logic              |     0.155 |    45682 |       --- |             --- |
+|   LUT as Logic           |     0.135 |    23473 |     63400 |           37.02 |
+|   CARRY4                 |     0.015 |     3466 |     15850 |           21.87 |
+|   Register               |     0.004 |    12602 |    126800 |            9.94 |
 |   LUT as Distributed RAM |    <0.001 |      144 |     19000 |            0.76 |
-|   LUT as Shift Register  |    <0.001 |       80 |     19000 |            0.42 |
-|   F7/F8 Muxes            |    <0.001 |      114 |     63400 |            0.18 |
+|   LUT as Shift Register  |    <0.001 |       79 |     19000 |            0.42 |
+|   F7/F8 Muxes            |    <0.001 |       93 |     63400 |            0.15 |
 |   Others                 |     0.000 |      264 |       --- |             --- |
-| Signals                  |     0.167 |    40577 |       --- |             --- |
-| Block RAM                |     0.164 |     93.5 |       135 |           69.26 |
+| Signals                  |     0.192 |    41995 |       --- |             --- |
+| Block RAM                |     0.167 |     93.5 |       135 |           69.26 |
 | MMCM                     |     0.118 |        1 |         6 |           16.67 |
-| DSPs                     |     0.098 |      135 |       240 |           56.25 |
-| I/O                      |     0.377 |       66 |       210 |           31.43 |
+| DSPs                     |     0.104 |      135 |       240 |           56.25 |
+| I/O                      |     0.376 |       66 |       210 |           31.43 |
 | Static Power             |     0.114 |          |           |                 |
-| Total                    |     1.224 |          |           |                 |
+| Total                    |     1.275 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -77,8 +77,8 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.634 |       0.612 |      0.022 |       NA    | Unspecified | NA         |
-| Vccaux    |       1.800 |     0.119 |       0.101 |      0.018 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.685 |       0.663 |      0.022 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.119 |       0.100 |      0.018 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.004 |       0.000 |      0.004 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco18    |       1.800 |     0.175 |       0.171 |      0.004 |       NA    | Unspecified | NA         |
@@ -151,36 +151,36 @@ Table of Contents
 +----------------------------+-----------+
 | Name                       | Power (W) |
 +----------------------------+-----------+
-| digilent_nexys4ddr         |     1.110 |
-|   Cfu                      |     0.520 |
-|     u_core                 |     0.517 |
-|       ENG[0].u_rq          |     0.010 |
-|       ENG[1].u_rq          |     0.010 |
-|       ENG[2].u_rq          |     0.010 |
-|       ENG[3].u_rq          |     0.010 |
-|       ENG[4].u_rq          |     0.009 |
-|       ENG[5].u_rq          |     0.010 |
-|       ENG[6].u_rq          |     0.010 |
-|       ENG[7].u_rq          |     0.010 |
-|       ENG[8].u_rq          |     0.010 |
+| digilent_nexys4ddr         |     1.161 |
+|   Cfu                      |     0.566 |
+|     u_core                 |     0.564 |
+|       ENG[0].u_rq          |     0.012 |
+|       ENG[1].u_rq          |     0.011 |
+|       ENG[2].u_rq          |     0.012 |
+|       ENG[3].u_rq          |     0.011 |
+|       ENG[4].u_rq          |     0.012 |
+|       ENG[5].u_rq          |     0.011 |
+|       ENG[6].u_rq          |     0.011 |
+|       ENG[7].u_rq          |     0.012 |
+|       ENG[8].u_rq          |     0.012 |
 |       G_BANK[0].u_dw       |     0.001 |
 |       G_BANK[0].u_if       |     0.004 |
-|       G_BANK[1].u_dw       |     0.007 |
-|       G_BANK[1].u_if       |     0.003 |
+|       G_BANK[1].u_dw       |     0.009 |
+|       G_BANK[1].u_if       |     0.004 |
 |       G_BANK[2].u_dw       |     0.001 |
-|       G_BANK[2].u_if       |     0.003 |
+|       G_BANK[2].u_if       |     0.004 |
 |       G_BANK[3].u_dw       |     0.001 |
-|       G_BANK[3].u_if       |     0.003 |
+|       G_BANK[3].u_if       |     0.004 |
 |       G_BANK[4].u_dw       |     0.001 |
-|       G_BANK[4].u_if       |     0.003 |
+|       G_BANK[4].u_if       |     0.004 |
 |       G_BANK[5].u_dw       |     0.004 |
-|       G_BANK[5].u_if       |     0.003 |
+|       G_BANK[5].u_if       |     0.004 |
 |       G_BANK[6].u_dw       |     0.001 |
 |       G_BANK[6].u_if       |     0.003 |
 |       G_BANK[7].u_dw       |     0.001 |
 |       G_BANK[7].u_if       |     0.004 |
 |       G_BANK[8].u_dw       |     0.001 |
-|       G_BANK[8].u_if       |     0.003 |
+|       G_BANK[8].u_if       |     0.004 |
 |       G_PRW[0].u_pw        |     0.002 |
 |       G_PRW[10].u_pw       |     0.002 |
 |       G_PRW[11].u_pw       |     0.002 |
@@ -238,15 +238,15 @@ Table of Contents
 |       G_PRW[8].u_pw        |     0.002 |
 |       G_PRW[9].u_pw        |     0.002 |
 |       u_dwb                |     0.001 |
-|       u_dwm                |     0.001 |
-|       u_dws                |     0.001 |
-|       u_exb                |     0.001 |
-|       u_exm                |     0.001 |
-|       u_exs                |     0.002 |
-|       u_exw                |     0.016 |
+|       u_dwm                |     0.002 |
+|       u_dws                |     0.002 |
+|       u_exb                |     0.002 |
+|       u_exm                |     0.002 |
+|       u_exs                |     0.005 |
+|       u_exw                |     0.014 |
 |       u_out                |     0.007 |
 |       u_prs                |     0.001 |
-|       u_rq_dw              |     0.042 |
+|       u_rq_dw              |     0.044 |
 |       u_rq_pr              |     0.012 |
 |   IOBUF                    |     0.007 |
 |   IOBUFDS                  |     0.006 |
@@ -257,7 +257,7 @@ Table of Contents
 |   IOBUF_10                 |     0.007 |
 |   IOBUF_11                 |     0.008 |
 |   IOBUF_12                 |     0.007 |
-|   IOBUF_13                 |     0.007 |
+|   IOBUF_13                 |     0.008 |
 |   IOBUF_14                 |     0.007 |
 |   IOBUF_15                 |     0.007 |
 |   IOBUF_2                  |     0.007 |
@@ -267,11 +267,11 @@ Table of Contents
 |   IOBUF_6                  |     0.007 |
 |   IOBUF_7                  |     0.008 |
 |   IOBUF_8                  |     0.008 |
-|   IOBUF_9                  |     0.008 |
+|   IOBUF_9                  |     0.007 |
 |   OBUFDS                   |     0.008 |
-|   VexRiscv                 |     0.045 |
-|     IBusCachedPlugin_cache |     0.011 |
-|     dataCache_1            |     0.005 |
+|   VexRiscv                 |     0.049 |
+|     IBusCachedPlugin_cache |     0.012 |
+|     dataCache_1            |     0.006 |
 +----------------------------+-----------+
 
 
